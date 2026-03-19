@@ -1,0 +1,4 @@
+study_id,site_id,flair,t1,t1gd,t2,seg,split
+study_000,0,/path/to/study_000/flair.nii.gz,/path/to/study_000/t1.nii.gz,/path/to/study_000/t1gd.nii.gz,/path/to/study_000/t2.nii.gz,/path/to/study_000/seg.nii.gz,train
+study_001,1,/path/to/study_001/flair.nii.gz,/path/to/study_001/t1.nii.gz,/path/to/study_001/t1gd.nii.gz,/path/to/study_001/t2.nii.gz,/path/to/study_001/seg.nii.gz,train
+study_002,2,/path/to/study_002/flair.nii.gz,/path/to/study_002/t1.nii.gz,/path/to/study_002/t1gd.nii.gz,/path/to/study_002/t2.nii.gz,/path/to/study_002/seg.nii.gz,val
